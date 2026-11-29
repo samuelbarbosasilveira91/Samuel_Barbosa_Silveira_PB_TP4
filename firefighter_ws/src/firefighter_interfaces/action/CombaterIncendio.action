@@ -1,0 +1,19 @@
+# Goal
+string zona_alvo
+float32 temperatura_limite_celsius
+float32 tempo_maximo_segundos
+int32 velocidade_motores_bo
+---
+# Result
+bool sucesso
+float32 tempo_total_execucao
+int32 focos_incendio_extintos
+float32 total_agua_usada_ml
+string relatorio_operacao
+---
+# Feedback
+string status_atual
+float32 temperatura_atual
+float32 progresso_porcentagem
+float32 nivel_reservatorio_agua
+bool chama_visivel

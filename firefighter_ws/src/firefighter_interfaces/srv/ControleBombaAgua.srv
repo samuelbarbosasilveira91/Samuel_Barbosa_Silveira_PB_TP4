@@ -1,0 +1,11 @@
+# Requisicao
+bool ativar_bomba
+float32 pressao_psi
+float32 duracao_segundos
+int32 angulo_mini_servo
+---
+# Resposta
+bool sucesso
+string mensagem
+float32 volume_agua_dispensado_ml
+float32 nivel_bateria_restante

@@ -1,0 +1,12 @@
+std_msgs/Header header
+string classe
+float32 confianca
+int32 x
+int32 y
+int32 w
+int32 h
+float32 distancia_estimada
+bool chama_detectada
+float32 leitura_sensor_chama_esquerdo
+float32 leitura_sensor_chama_central
+float32 leitura_sensor_chama_direito
